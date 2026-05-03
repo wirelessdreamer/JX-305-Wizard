@@ -1,3 +1,7 @@
+import { existsSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { getAsset, getAssetKeys, isSea } from "node:sea";
+import { fileURLToPath } from "node:url";
 import cors from "cors";
 import express from "express";
 import { z } from "zod";
@@ -8,8 +12,13 @@ import type { PatchQuery } from "../shared/types.js";
 
 const app = express();
 const port = Number(process.env.PORT ?? 3050);
-const database = openAppDatabase(process.env.JX305_DB_PATH);
+const databasePath =
+  process.env.JX305_DB_PATH ?? (isSea() ? join(dirname(process.execPath), "data", "jx305-wizard.sqlite") : undefined);
+const database = openAppDatabase(databasePath);
 const midi = createMidiAdapter();
+const staticDir = isSea()
+  ? ""
+  : resolve(process.env.JX305_STATIC_DIR ?? join(dirname(fileURLToPath(import.meta.url)), "..", "dist"));
 
 app.use(cors());
 app.use(express.json({ limit: "2mb" }));
@@ -123,8 +132,26 @@ app.post("/api/ai/search", async (request, response) => {
   response.json(await searchPatchesWithAi(body.query, fallback));
 });
 
+if (isSea()) {
+  const assetKeys = new Set(getAssetKeys());
+  app.get(/^(?!\/api).*/, (request, response) => {
+    const requestPath = request.path === "/" ? "/index.html" : request.path;
+    const assetKey = `dist${requestPath}`;
+    if (assetKeys.has(assetKey)) {
+      response.type(contentTypeForPath(requestPath)).send(Buffer.from(getAsset(assetKey)));
+      return;
+    }
+    response.type("html").send(getAsset("dist/index.html", "utf8"));
+  });
+} else if (existsSync(join(staticDir, "index.html"))) {
+  app.use(express.static(staticDir));
+  app.get(/^(?!\/api).*/, (_request, response) => {
+    response.sendFile(join(staticDir, "index.html"));
+  });
+}
+
 app.listen(port, () => {
-  console.log(`JX-305 Wizard API listening on http://localhost:${port}`);
+  console.log(`JX-305 Wizard listening on http://localhost:${port}`);
 });
 
 const patchUpdateSchema = z.object({
@@ -143,4 +170,15 @@ function stringQuery(value: unknown): string | undefined {
 
 function sourceQuery(value: unknown): PatchQuery["source"] {
   return value === "preset" || value === "user" || value === "card" || value === "all" ? value : "all";
+}
+
+function contentTypeForPath(pathname: string): string {
+  if (pathname.endsWith(".html")) return "html";
+  if (pathname.endsWith(".js")) return "text/javascript";
+  if (pathname.endsWith(".css")) return "text/css";
+  if (pathname.endsWith(".json")) return "json";
+  if (pathname.endsWith(".svg")) return "image/svg+xml";
+  if (pathname.endsWith(".png")) return "image/png";
+  if (pathname.endsWith(".ico")) return "image/x-icon";
+  return "application/octet-stream";
 }

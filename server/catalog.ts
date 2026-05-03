@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
+import { getAsset, isSea } from "node:sea";
 import { fileURLToPath } from "node:url";
 import type { BankSelect, Patch, PatchSource } from "../shared/types.js";
 
@@ -18,10 +19,7 @@ interface BankSpec {
   programOffset: number;
 }
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const presetSeeds = JSON.parse(
-  readFileSync(join(__dirname, "data", "preset-patches.json"), "utf8")
-) as PresetSeed[];
+const presetSeeds = loadPresetSeeds();
 
 const presetSpecs: Record<string, BankSpec> = {
   A: { source: "preset", bank: "A", bankLabel: "Preset A", msb: 81, lsb: 0, programOffset: 0 },
@@ -201,4 +199,12 @@ function makeSlots(): string[] {
     }
   }
   return slots;
+}
+
+function loadPresetSeeds(): PresetSeed[] {
+  if (isSea()) {
+    return JSON.parse(getAsset("server/data/preset-patches.json", "utf8")) as PresetSeed[];
+  }
+  const currentDir = dirname(fileURLToPath(import.meta.url));
+  return JSON.parse(readFileSync(join(currentDir, "data", "preset-patches.json"), "utf8")) as PresetSeed[];
 }

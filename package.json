@@ -8,6 +8,9 @@
     "dev:web": "vite --host 0.0.0.0",
     "dev:api": "tsx watch server/index.ts",
     "build": "tsc -b && vite build",
+    "build:server": "tsc -p tsconfig.release.json",
+    "build:distributable": "node scripts/build-distributable.mjs",
+    "build:exe": "node scripts/build-exe.mjs",
     "test": "vitest run",
     "typecheck": "tsc -b"
   },
@@ -28,6 +31,8 @@
     "@types/node": "^24.10.2",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
+    "esbuild": "^0.28.0",
+    "postject": "^1.0.0-alpha.6",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
     "vite": "^7.3.0",
