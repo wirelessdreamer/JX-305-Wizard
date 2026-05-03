@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JX-305 Crate Browser Prototype</title>
+    <style>
+      :root { font-family: Inter, system-ui, sans-serif; color: #f6f1df; background: #101112; --panel:#1c1f22; --line:#343940; --green:#72d46b; --amber:#efbd54; --cyan:#65c7dc; --muted:#a9aca5; }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 14px; background: #101112; }
+      .app { min-height: calc(100vh - 28px); display: grid; grid-template-columns: 260px 1fr 340px; gap: 12px; }
+      aside, main { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+      .side { padding: 12px; }
+      h1, h2, p { margin: 0; letter-spacing: 0; }
+      h1 { font-size: 22px; margin-bottom: 12px; }
+      h2 { font-size: 18px; }
+      input, button { font: inherit; }
+      input { width: 100%; height: 44px; padding: 0 12px; color: #f6f1df; background: #111315; border: 1px solid var(--line); border-radius: 8px; }
+      button { min-height: 38px; border: 1px solid var(--line); border-radius: 7px; color: inherit; background: #24282d; cursor: pointer; }
+      .banks, .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+      .banks button { flex: 1 1 82px; }
+      .active { background: var(--amber); color: #101112; border-color: var(--amber); }
+      .tag { padding: 7px 10px; font-size: 12px; }
+      header { height: 74px; display: flex; align-items: center; justify-content: space-between; padding: 12px; border-bottom: 1px solid var(--line); }
+      .rows { height: calc(100vh - 116px); overflow: auto; padding: 8px; }
+      .row { width: 100%; min-height: 58px; display: grid; grid-template-columns: 54px 1fr 116px 98px; align-items: center; gap: 8px; margin-bottom: 7px; padding: 8px; text-align: left; }
+      .slot { display: grid; place-items: center; width: 42px; height: 34px; color: #101112; background: var(--cyan); border-radius: 6px; font-weight: 800; }
+      .name { font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .meta { color: var(--muted); font-size: 13px; }
+      .detail { padding: 14px; }
+      .hero { height: 128px; margin: 14px 0; border: 1px solid var(--line); border-radius: 8px; background: repeating-linear-gradient(90deg,#eee 0 22px,#151719 22px 30px,#eee 30px 52px); position: relative; overflow: hidden; }
+      .hero:before { content:""; position:absolute; left:0; right:0; top:0; height:56px; background:#16191c; border-bottom:1px solid var(--line); }
+      .wave { height: 88px; display: grid; grid-template-columns: repeat(36, 1fr); align-items: center; gap: 3px; padding: 8px; background: #111315; border: 1px solid var(--line); border-radius: 8px; }
+      .wave i { display: block; min-height: 8px; border-radius: 999px; background: linear-gradient(#b493ff, #65c7dc); }
+      .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+      .primary { background: var(--green); color: #101112; border-color: var(--green); font-weight: 800; }
+      .status { color: var(--amber); min-height: 34px; }
+      @media (max-width: 900px) { .app { grid-template-columns: 1fr; } .rows { height: 420px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="side">
+        <h1>Crate Browser</h1>
+        <input id="search" placeholder="acid, bass, vocal, 808..." />
+        <div class="banks" id="banks"></div>
+        <div class="tags" id="tags"></div>
+      </aside>
+      <main>
+        <header><h2 id="count">Patches</h2><button id="fav">Favorites</button></header>
+        <div class="rows" id="rows"></div>
+      </main>
+      <aside class="detail">
+        <h2 id="title">Lead TB 1</h2>
+        <p class="meta" id="subtitle">Preset A / A11 / 81-0-1</p>
+        <div class="hero"></div>
+        <div class="actions"><button class="primary" id="select">Select</button><button class="primary" id="audition">Audition</button></div>
+        <div class="wave" id="wave"></div>
+        <p class="status" id="status">Library preview placeholder ready.</p>
+      </aside>
+    </div>
+    <script>
+      const patches = [
+        ["A11","Lead TB 1","Acid","81/0/1"],["A12","Dist TB 1","Acid","81/0/2"],["A53","Moon Lead","Lead","81/0/35"],["B51","Def Bass 2","Bass","81/0/97"],["C54","OB Rezo Pad","Pad","81/1/36"],["E13","White Noise","FX","81/2/3"],["H52","TR808 Kick","Rhythm","81/3/98"],["I13","St.Ac.Piano","Keys","82/0/3"],["J57","Oboe & Cla","Winds","82/0/103"]
+      ].map(([slot,name,cat,midi],i)=>({slot,name,cat,midi,fav:false,id:i}));
+      let selected = patches[0], bank = "All", favOnly = false;
+      const banks = ["All","Preset A","Preset B","Preset C","Preset H","Preset I","Preset J"];
+      const tags = ["acid","bass","wide","classic-drum","vocal","effect","playable"];
+      const rows = document.querySelector("#rows");
+      function draw() {
+        const q = search.value.toLowerCase();
+        const list = patches.filter(p => (!favOnly || p.fav) && [p.name,p.cat,p.slot].join(" ").toLowerCase().includes(q));
+        count.textContent = `${list.length} patches`;
+        rows.innerHTML = list.map(p => `<button class="row ${p.id===selected.id?'active':''}" data-id="${p.id}"><span class="slot">${p.slot}</span><span class="name">${p.name}</span><span class="meta">${p.cat}</span><span class="meta">${p.midi}</span></button>`).join("");
+        document.querySelectorAll(".row").forEach(b => b.onclick = () => { selected = patches[Number(b.dataset.id)]; detail(); draw(); });
+      }
+      function detail(){ title.textContent=selected.name; subtitle.textContent=`${selected.slot} / ${selected.cat} / ${selected.midi}`; wave.innerHTML=Array.from({length:36},(_,i)=>`<i style="height:${12+Math.abs(Math.sin(i+selected.id))*62}px"></i>`).join(""); }
+      const banksEl = document.querySelector("#banks"); banksEl.innerHTML = banks.map((b,i)=>`<button class="${i===0?'active':''}">${b}</button>`).join("");
+      const tagsEl = document.querySelector("#tags"); tagsEl.innerHTML = tags.map(t=>`<button class="tag">${t}</button>`).join("");
+      search.oninput = draw; fav.onclick = () => { favOnly=!favOnly; fav.classList.toggle("active", favOnly); draw(); };
+      select.onclick = () => status.textContent = `Sent safe Bank Select + Program Change for ${selected.name}.`;
+      audition.onclick = () => status.textContent = `No sample captured yet. Queued hardware audition phrase for ${selected.name}.`;
+      detail(); draw();
+    </script>
+  </body>
+</html>

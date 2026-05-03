@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JX-305 AI Sound Lab Prototype</title>
+    <style>
+      :root { font-family: Inter, system-ui, sans-serif; color:#f5f0e1; background:#111214; --panel:#1d2023; --line:#363b42; --green:#75d672; --amber:#efbd54; --cyan:#62c7d9; --violet:#ad91ff; --muted:#aaada6; }
+      * { box-sizing:border-box; }
+      body { margin:0; padding:14px; }
+      .lab { min-height:calc(100vh - 28px); display:grid; grid-template-columns: minmax(320px, 440px) 1fr; gap:12px; }
+      section { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+      .prompt { padding:14px; display:grid; grid-template-rows:auto auto 1fr auto; gap:12px; }
+      h1,h2,p { margin:0; letter-spacing:0; }
+      textarea { width:100%; min-height:138px; resize:vertical; padding:12px; color:#f5f0e1; background:#111315; border:1px solid var(--line); border-radius:8px; font:inherit; }
+      button { min-height:42px; border:1px solid var(--line); border-radius:8px; color:inherit; background:#24282d; font:inherit; cursor:pointer; }
+      .primary { color:#111214; background:var(--green); border-color:var(--green); font-weight:800; }
+      .drop { min-height:154px; display:grid; place-items:center; border:1px dashed #59616a; border-radius:8px; color:var(--muted); background:#141719; text-align:center; padding:12px; }
+      .results { display:grid; grid-template-rows:auto 1fr; }
+      header { min-height:74px; display:flex; align-items:center; justify-content:space-between; padding:12px; border-bottom:1px solid var(--line); }
+      .cards { display:grid; grid-template-columns:repeat(3,minmax(180px,1fr)); gap:10px; padding:10px; overflow:auto; }
+      .card { min-height:250px; display:grid; grid-template-rows:auto auto 96px 1fr auto; gap:8px; padding:12px; text-align:left; }
+      .card.active { border-color:var(--cyan); background:#20272b; }
+      .score { color:#111214; background:var(--amber); border-radius:999px; padding:5px 9px; font-weight:900; }
+      .wave { display:grid; grid-template-columns:repeat(28,1fr); align-items:center; gap:3px; padding:8px; border:1px solid var(--line); border-radius:8px; background:#111315; }
+      .wave i { display:block; min-height:8px; border-radius:999px; background:linear-gradient(var(--violet),var(--cyan)); }
+      .chips { display:flex; flex-wrap:wrap; gap:6px; }
+      .chip { padding:5px 8px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:12px; }
+      .tweaks { color:var(--muted); font-size:13px; line-height:1.35; }
+      @media(max-width:960px){ .lab{grid-template-columns:1fr;} .cards{grid-template-columns:1fr;} }
+    </style>
+  </head>
+  <body>
+    <main class="lab">
+      <section class="prompt">
+        <div><h1>AI Sound Lab</h1><p class="tweaks">Prompt, reference audio, patch match, temporary edit plan.</p></div>
+        <textarea id="prompt">A dirty acid bass that talks a little, like a 303 run through a vocal filter.</textarea>
+        <div class="drop" id="drop">Reference audio slot<br />pending local capture library</div>
+        <button class="primary" id="ask">Find patches</button>
+      </section>
+      <section class="results">
+        <header><h2>Recommendations</h2><span id="mode" class="chip">local structured mode</span></header>
+        <div class="cards" id="cards"></div>
+      </section>
+    </main>
+    <script>
+      const patches=[["A11","Lead TB 1",.94,["acid","solo","distorted"],"Raise resonance, shorten amp release, add filter envelope depth."],["A16","TB + Voco",.91,["acid","vocal","motion"],"Use as the first candidate for the talking quality."],["B56","System Bass",.76,["bass","low-end"],"Brighten cutoff and add LFO filter depth."],["C55","Sweet Vocode",.68,["vocal","wide"],"Layer only if hardware part routing is available."],["A57","JP8 Sprang",.52,["vintage","lead"],"Try as a cleaner alternate."]];
+      function draw(){ cards.innerHTML=patches.map((p,i)=>`<button class="card ${i===0?'active':''}"><div><strong>${p[1]}</strong><span class="score" style="float:right">${Math.round(p[2]*100)}%</span></div><p class="tweaks">${p[0]} / ${p[3].join(", ")}</p><div class="wave">${Array.from({length:28},(_,x)=>`<i style="height:${10+Math.abs(Math.sin(x+i))*70}px"></i>`).join("")}</div><div class="chips">${p[3].map(t=>`<span class="chip">${t}</span>`).join("")}</div><p class="tweaks">${p[4]}</p></button>`).join(""); }
+      ask.onclick=()=>{ mode.textContent="ranked from prompt"; draw(); };
+      draw();
+    </script>
+  </body>
+</html>

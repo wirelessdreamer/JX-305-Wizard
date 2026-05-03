@@ -1,0 +1,3202 @@
+[
+  {
+    "slot": "A11",
+    "program": 1,
+    "name": "Lead TB 1"
+  },
+  {
+    "slot": "A12",
+    "program": 2,
+    "name": "Dist TB 1"
+  },
+  {
+    "slot": "A13",
+    "program": 3,
+    "name": "Dist Sqr TB"
+  },
+  {
+    "slot": "A14",
+    "program": 4,
+    "name": "Dist TB 2"
+  },
+  {
+    "slot": "A15",
+    "program": 5,
+    "name": "Dist TB 3"
+  },
+  {
+    "slot": "A16",
+    "program": 6,
+    "name": "TB + Voco"
+  },
+  {
+    "slot": "A17",
+    "program": 7,
+    "name": "Dist TB 4"
+  },
+  {
+    "slot": "A18",
+    "program": 8,
+    "name": "Lead TB 2"
+  },
+  {
+    "slot": "A21",
+    "program": 9,
+    "name": "Devil TB"
+  },
+  {
+    "slot": "A22",
+    "program": 10,
+    "name": "Dual TB"
+  },
+  {
+    "slot": "A23",
+    "program": 11,
+    "name": "HiLo303ModSw"
+  },
+  {
+    "slot": "A24",
+    "program": 12,
+    "name": "Arpness TB"
+  },
+  {
+    "slot": "A25",
+    "program": 13,
+    "name": "Acid Line"
+  },
+  {
+    "slot": "A26",
+    "program": 14,
+    "name": "Dist TB 5"
+  },
+  {
+    "slot": "A27",
+    "program": 15,
+    "name": "Lead TB 3"
+  },
+  {
+    "slot": "A28",
+    "program": 16,
+    "name": "Lead TB 4"
+  },
+  {
+    "slot": "A31",
+    "program": 17,
+    "name": "TB Tra Bass"
+  },
+  {
+    "slot": "A32",
+    "program": 18,
+    "name": "Acid TB"
+  },
+  {
+    "slot": "A33",
+    "program": 19,
+    "name": "Psyche-TB"
+  },
+  {
+    "slot": "A34",
+    "program": 20,
+    "name": "TB + Sine"
+  },
+  {
+    "slot": "A35",
+    "program": 21,
+    "name": "Hi-Pass TB"
+  },
+  {
+    "slot": "A36",
+    "program": 22,
+    "name": "Moog Saw"
+  },
+  {
+    "slot": "A37",
+    "program": 23,
+    "name": "OB Saw"
+  },
+  {
+    "slot": "A38",
+    "program": 24,
+    "name": "MG Lead"
+  },
+  {
+    "slot": "A41",
+    "program": 25,
+    "name": "Poly Key"
+  },
+  {
+    "slot": "A42",
+    "program": 26,
+    "name": "Synth Pulse"
+  },
+  {
+    "slot": "A43",
+    "program": 27,
+    "name": "Dual Profs"
+  },
+  {
+    "slot": "A44",
+    "program": 28,
+    "name": "Axe of 80"
+  },
+  {
+    "slot": "A45",
+    "program": 29,
+    "name": "MG Square"
+  },
+  {
+    "slot": "A46",
+    "program": 30,
+    "name": "Square Lead1"
+  },
+  {
+    "slot": "A47",
+    "program": 31,
+    "name": "Square Lead2"
+  },
+  {
+    "slot": "A48",
+    "program": 32,
+    "name": "Square Lead3"
+  },
+  {
+    "slot": "A51",
+    "program": 33,
+    "name": "Lucky"
+  },
+  {
+    "slot": "A52",
+    "program": 34,
+    "name": "Synth Lead 1"
+  },
+  {
+    "slot": "A53",
+    "program": 35,
+    "name": "Moon Lead"
+  },
+  {
+    "slot": "A54",
+    "program": 36,
+    "name": "Rezo SynLead"
+  },
+  {
+    "slot": "A55",
+    "program": 37,
+    "name": "Wspy Synth"
+  },
+  {
+    "slot": "A56",
+    "program": 38,
+    "name": "Enorjizor"
+  },
+  {
+    "slot": "A57",
+    "program": 39,
+    "name": "JP8 Sprang"
+  },
+  {
+    "slot": "A58",
+    "program": 40,
+    "name": "PortaSynLead"
+  },
+  {
+    "slot": "A61",
+    "program": 41,
+    "name": "Wah Lead"
+  },
+  {
+    "slot": "A62",
+    "program": 42,
+    "name": "Beep Mod"
+  },
+  {
+    "slot": "A63",
+    "program": 43,
+    "name": "Dist Lead 1"
+  },
+  {
+    "slot": "A64",
+    "program": 44,
+    "name": "Freaky Fry"
+  },
+  {
+    "slot": "A65",
+    "program": 45,
+    "name": "JU2 SubOsc 1"
+  },
+  {
+    "slot": "A66",
+    "program": 46,
+    "name": "JU2 SubOsc 2"
+  },
+  {
+    "slot": "A67",
+    "program": 47,
+    "name": "Froggy"
+  },
+  {
+    "slot": "A68",
+    "program": 48,
+    "name": "Synth Lead 2"
+  },
+  {
+    "slot": "A71",
+    "program": 49,
+    "name": "Singin' MINI"
+  },
+  {
+    "slot": "A72",
+    "program": 50,
+    "name": "Plastic Tone"
+  },
+  {
+    "slot": "A73",
+    "program": 51,
+    "name": "SinusoidRave"
+  },
+  {
+    "slot": "A74",
+    "program": 52,
+    "name": "Sine Me Up"
+  },
+  {
+    "slot": "A75",
+    "program": 53,
+    "name": "Spooky Sine"
+  },
+  {
+    "slot": "A76",
+    "program": 54,
+    "name": "Sine Tone"
+  },
+  {
+    "slot": "A77",
+    "program": 55,
+    "name": "D50 Saw Lead"
+  },
+  {
+    "slot": "A78",
+    "program": 56,
+    "name": "Dst Syn Lead"
+  },
+  {
+    "slot": "A81",
+    "program": 57,
+    "name": "Big Up Massv"
+  },
+  {
+    "slot": "A82",
+    "program": 58,
+    "name": "Warm SawLead"
+  },
+  {
+    "slot": "A83",
+    "program": 59,
+    "name": "Hartnoll Era"
+  },
+  {
+    "slot": "A84",
+    "program": 60,
+    "name": "Skegness 97"
+  },
+  {
+    "slot": "A85",
+    "program": 61,
+    "name": "Simply June"
+  },
+  {
+    "slot": "A86",
+    "program": 62,
+    "name": "The Brothers"
+  },
+  {
+    "slot": "A87",
+    "program": 63,
+    "name": "Dist Lead 2"
+  },
+  {
+    "slot": "A88",
+    "program": 64,
+    "name": "Dark SawLead"
+  },
+  {
+    "slot": "B11",
+    "program": 65,
+    "name": "Dist Lead 3"
+  },
+  {
+    "slot": "B12",
+    "program": 66,
+    "name": "Mosquito"
+  },
+  {
+    "slot": "B13",
+    "program": 67,
+    "name": "Phazyn Vox"
+  },
+  {
+    "slot": "B14",
+    "program": 68,
+    "name": "Voc Saw"
+  },
+  {
+    "slot": "B15",
+    "program": 69,
+    "name": "VT Vox"
+  },
+  {
+    "slot": "B16",
+    "program": 70,
+    "name": "Pure Voice"
+  },
+  {
+    "slot": "B17",
+    "program": 71,
+    "name": "Robo Vox"
+  },
+  {
+    "slot": "B18",
+    "program": 72,
+    "name": "Hallucinate"
+  },
+  {
+    "slot": "B21",
+    "program": 73,
+    "name": "Seq.Synth"
+  },
+  {
+    "slot": "B22",
+    "program": 74,
+    "name": "Analog Seq"
+  },
+  {
+    "slot": "B23",
+    "program": 75,
+    "name": "Ana Punch"
+  },
+  {
+    "slot": "B24",
+    "program": 76,
+    "name": "Atom Brain"
+  },
+  {
+    "slot": "B25",
+    "program": 77,
+    "name": "Fooled MC"
+  },
+  {
+    "slot": "B26",
+    "program": 78,
+    "name": "101 Bass 1"
+  },
+  {
+    "slot": "B27",
+    "program": 79,
+    "name": "House Bass"
+  },
+  {
+    "slot": "B28",
+    "program": 80,
+    "name": "101 Bass 2"
+  },
+  {
+    "slot": "B31",
+    "program": 81,
+    "name": "202 Bass"
+  },
+  {
+    "slot": "B32",
+    "program": 82,
+    "name": "Psycho Funk"
+  },
+  {
+    "slot": "B33",
+    "program": 83,
+    "name": "Talking Line"
+  },
+  {
+    "slot": "B34",
+    "program": 84,
+    "name": "Inside Bass"
+  },
+  {
+    "slot": "B35",
+    "program": 85,
+    "name": "Bubble Bass"
+  },
+  {
+    "slot": "B36",
+    "program": 86,
+    "name": "Bass Bleep"
+  },
+  {
+    "slot": "B37",
+    "program": 87,
+    "name": "Wiggle Bass"
+  },
+  {
+    "slot": "B38",
+    "program": 88,
+    "name": "Twist Bass"
+  },
+  {
+    "slot": "B41",
+    "program": 89,
+    "name": "Octa Bass"
+  },
+  {
+    "slot": "B42",
+    "program": 90,
+    "name": "BT's Sticky"
+  },
+  {
+    "slot": "B43",
+    "program": 91,
+    "name": "MG Bass"
+  },
+  {
+    "slot": "B44",
+    "program": 92,
+    "name": "FM Super Bs"
+  },
+  {
+    "slot": "B45",
+    "program": 93,
+    "name": "Solid Bass"
+  },
+  {
+    "slot": "B46",
+    "program": 94,
+    "name": "T Nite Bass"
+  },
+  {
+    "slot": "B47",
+    "program": 95,
+    "name": "Front 505"
+  },
+  {
+    "slot": "B48",
+    "program": 96,
+    "name": "Def Bass 1"
+  },
+  {
+    "slot": "B51",
+    "program": 97,
+    "name": "Def Bass 2"
+  },
+  {
+    "slot": "B52",
+    "program": 98,
+    "name": "Sine Bass 1"
+  },
+  {
+    "slot": "B53",
+    "program": 99,
+    "name": "Sine Bass 2"
+  },
+  {
+    "slot": "B54",
+    "program": 100,
+    "name": "RollModRezBs"
+  },
+  {
+    "slot": "B55",
+    "program": 101,
+    "name": "Gate Me Buzz"
+  },
+  {
+    "slot": "B56",
+    "program": 102,
+    "name": "System Bass"
+  },
+  {
+    "slot": "B57",
+    "program": 103,
+    "name": "Spike Bass"
+  },
+  {
+    "slot": "B58",
+    "program": 104,
+    "name": "Solid Goa"
+  },
+  {
+    "slot": "B61",
+    "program": 105,
+    "name": "Rezo Bass"
+  },
+  {
+    "slot": "B62",
+    "program": 106,
+    "name": "Blip Bass"
+  },
+  {
+    "slot": "B63",
+    "program": 107,
+    "name": "Pizz Bass"
+  },
+  {
+    "slot": "B64",
+    "program": 108,
+    "name": "Voco Bass"
+  },
+  {
+    "slot": "B65",
+    "program": 109,
+    "name": "VoCoRoBo"
+  },
+  {
+    "slot": "B66",
+    "program": 110,
+    "name": "Dust Bass"
+  },
+  {
+    "slot": "B67",
+    "program": 111,
+    "name": "ArtCore Bass"
+  },
+  {
+    "slot": "B68",
+    "program": 112,
+    "name": "NU-NRG Bass"
+  },
+  {
+    "slot": "B71",
+    "program": 113,
+    "name": "TalkBox Bass"
+  },
+  {
+    "slot": "B72",
+    "program": 114,
+    "name": "Incontinence"
+  },
+  {
+    "slot": "B73",
+    "program": 115,
+    "name": "Bari Voice"
+  },
+  {
+    "slot": "B74",
+    "program": 116,
+    "name": "Ac.Bass"
+  },
+  {
+    "slot": "B75",
+    "program": 117,
+    "name": "E.Ac.Bass"
+  },
+  {
+    "slot": "B76",
+    "program": 118,
+    "name": "Acid Jazz Bs"
+  },
+  {
+    "slot": "B77",
+    "program": 119,
+    "name": "Soup's Bass"
+  },
+  {
+    "slot": "B78",
+    "program": 120,
+    "name": "Fingered Bs"
+  },
+  {
+    "slot": "B81",
+    "program": 121,
+    "name": "FingBsVeloSw"
+  },
+  {
+    "slot": "B82",
+    "program": 122,
+    "name": "PickedBass 1"
+  },
+  {
+    "slot": "B83",
+    "program": 123,
+    "name": "PickedBass 2"
+  },
+  {
+    "slot": "B84",
+    "program": 124,
+    "name": "Fretless Bs"
+  },
+  {
+    "slot": "B85",
+    "program": 125,
+    "name": "Phot Bass"
+  },
+  {
+    "slot": "B86",
+    "program": 126,
+    "name": "Slap Bass"
+  },
+  {
+    "slot": "B87",
+    "program": 127,
+    "name": "R&B B-Slides"
+  },
+  {
+    "slot": "B88",
+    "program": 128,
+    "name": "Syn Stack 1"
+  },
+  {
+    "slot": "C11",
+    "program": 1,
+    "name": "Strong Brass"
+  },
+  {
+    "slot": "C12",
+    "program": 2,
+    "name": "You Can Fly"
+  },
+  {
+    "slot": "C13",
+    "program": 3,
+    "name": "Syn stack 2"
+  },
+  {
+    "slot": "C14",
+    "program": 4,
+    "name": "Dawn Of Man"
+  },
+  {
+    "slot": "C15",
+    "program": 5,
+    "name": "Saw Stack 1"
+  },
+  {
+    "slot": "C16",
+    "program": 6,
+    "name": "Saw Stack 2"
+  },
+  {
+    "slot": "C17",
+    "program": 7,
+    "name": "DLM Stack"
+  },
+  {
+    "slot": "C18",
+    "program": 8,
+    "name": "DOC Stack"
+  },
+  {
+    "slot": "C21",
+    "program": 9,
+    "name": "LN2 Stack"
+  },
+  {
+    "slot": "C22",
+    "program": 10,
+    "name": "Bend Stack"
+  },
+  {
+    "slot": "C23",
+    "program": 11,
+    "name": "Freedom"
+  },
+  {
+    "slot": "C24",
+    "program": 12,
+    "name": "Good Bean"
+  },
+  {
+    "slot": "C25",
+    "program": 13,
+    "name": "JP8000 5th"
+  },
+  {
+    "slot": "C26",
+    "program": 14,
+    "name": "Mega 5th"
+  },
+  {
+    "slot": "C27",
+    "program": 15,
+    "name": "5th Saw"
+  },
+  {
+    "slot": "C28",
+    "program": 16,
+    "name": "4th Saw"
+  },
+  {
+    "slot": "C31",
+    "program": 17,
+    "name": "Soundtrack"
+  },
+  {
+    "slot": "C32",
+    "program": 18,
+    "name": "Rise Pad"
+  },
+  {
+    "slot": "C33",
+    "program": 19,
+    "name": "Warm Pad"
+  },
+  {
+    "slot": "C34",
+    "program": 20,
+    "name": "JP + OB Pad"
+  },
+  {
+    "slot": "C35",
+    "program": 21,
+    "name": "Planet"
+  },
+  {
+    "slot": "C36",
+    "program": 22,
+    "name": "Additive"
+  },
+  {
+    "slot": "C37",
+    "program": 23,
+    "name": "Noise Pad"
+  },
+  {
+    "slot": "C38",
+    "program": 24,
+    "name": "Sweep Pad 1"
+  },
+  {
+    "slot": "C41",
+    "program": 25,
+    "name": "Sweep Pad 2"
+  },
+  {
+    "slot": "C42",
+    "program": 26,
+    "name": "Alles Padde"
+  },
+  {
+    "slot": "C43",
+    "program": 27,
+    "name": "Sky Light"
+  },
+  {
+    "slot": "C44",
+    "program": 28,
+    "name": "Stargate MC"
+  },
+  {
+    "slot": "C45",
+    "program": 29,
+    "name": "Middle Grow"
+  },
+  {
+    "slot": "C46",
+    "program": 30,
+    "name": "AiRye Bread"
+  },
+  {
+    "slot": "C47",
+    "program": 31,
+    "name": "NU-NRG Org"
+  },
+  {
+    "slot": "C48",
+    "program": 32,
+    "name": "Halo Pad"
+  },
+  {
+    "slot": "C51",
+    "program": 33,
+    "name": "Str/Brs Pad"
+  },
+  {
+    "slot": "C52",
+    "program": 34,
+    "name": "Syn Brs Pad"
+  },
+  {
+    "slot": "C53",
+    "program": 35,
+    "name": "Simple Pad"
+  },
+  {
+    "slot": "C54",
+    "program": 36,
+    "name": "OB Rezo Pad"
+  },
+  {
+    "slot": "C55",
+    "program": 37,
+    "name": "Sweet Vocode"
+  },
+  {
+    "slot": "C56",
+    "program": 38,
+    "name": "Thin Pad"
+  },
+  {
+    "slot": "C57",
+    "program": 39,
+    "name": "Attack Pad"
+  },
+  {
+    "slot": "C58",
+    "program": 40,
+    "name": "Metal Pad"
+  },
+  {
+    "slot": "C61",
+    "program": 41,
+    "name": "Atmosphere"
+  },
+  {
+    "slot": "C62",
+    "program": 42,
+    "name": "Fantasia"
+  },
+  {
+    "slot": "C63",
+    "program": 43,
+    "name": "Feedbackwave"
+  },
+  {
+    "slot": "C64",
+    "program": 44,
+    "name": "Pacifica"
+  },
+  {
+    "slot": "C65",
+    "program": 45,
+    "name": "Atmosphere 2"
+  },
+  {
+    "slot": "C66",
+    "program": 46,
+    "name": "Sub Atmosphe"
+  },
+  {
+    "slot": "C67",
+    "program": 47,
+    "name": "Machine Pad"
+  },
+  {
+    "slot": "C68",
+    "program": 48,
+    "name": "Detuned Pad"
+  },
+  {
+    "slot": "C71",
+    "program": 49,
+    "name": "Scoop Pad"
+  },
+  {
+    "slot": "C72",
+    "program": 50,
+    "name": "Psycho Trevo"
+  },
+  {
+    "slot": "C73",
+    "program": 51,
+    "name": "Floating Pad"
+  },
+  {
+    "slot": "C74",
+    "program": 52,
+    "name": "Fancy Pad"
+  },
+  {
+    "slot": "C75",
+    "program": 53,
+    "name": "Strings 1"
+  },
+  {
+    "slot": "C76",
+    "program": 54,
+    "name": "Strings 2"
+  },
+  {
+    "slot": "C77",
+    "program": 55,
+    "name": "Old StringSW"
+  },
+  {
+    "slot": "C78",
+    "program": 56,
+    "name": "Swim Strings"
+  },
+  {
+    "slot": "C81",
+    "program": 57,
+    "name": "Eclip-Str"
+  },
+  {
+    "slot": "C82",
+    "program": 58,
+    "name": "Slow Strings"
+  },
+  {
+    "slot": "C83",
+    "program": 59,
+    "name": "OB Slow Str"
+  },
+  {
+    "slot": "C84",
+    "program": 60,
+    "name": "Syn.Strings1"
+  },
+  {
+    "slot": "C85",
+    "program": 61,
+    "name": "Syn.Strings2"
+  },
+  {
+    "slot": "C86",
+    "program": 62,
+    "name": "OB Strings"
+  },
+  {
+    "slot": "C87",
+    "program": 63,
+    "name": "Rhap Strings"
+  },
+  {
+    "slot": "C88",
+    "program": 64,
+    "name": "Banded Jupe"
+  },
+  {
+    "slot": "D11",
+    "program": 65,
+    "name": "NU-NRG Str"
+  },
+  {
+    "slot": "D12",
+    "program": 66,
+    "name": "Violin"
+  },
+  {
+    "slot": "D13",
+    "program": 67,
+    "name": "Contrabass"
+  },
+  {
+    "slot": "D14",
+    "program": 68,
+    "name": "Tremolo Str"
+  },
+  {
+    "slot": "D15",
+    "program": 69,
+    "name": "Pizzicato 1"
+  },
+  {
+    "slot": "D16",
+    "program": 70,
+    "name": "Pizzicato 2"
+  },
+  {
+    "slot": "D17",
+    "program": 71,
+    "name": "Pizz It"
+  },
+  {
+    "slot": "D18",
+    "program": 72,
+    "name": "Guardians"
+  },
+  {
+    "slot": "D21",
+    "program": 73,
+    "name": "Gat Passion"
+  },
+  {
+    "slot": "D22",
+    "program": 74,
+    "name": "Syn Harp"
+  },
+  {
+    "slot": "D23",
+    "program": 75,
+    "name": "Voice Oohs"
+  },
+  {
+    "slot": "D24",
+    "program": 76,
+    "name": "Solo Vox"
+  },
+  {
+    "slot": "D25",
+    "program": 77,
+    "name": "Syn Vox"
+  },
+  {
+    "slot": "D26",
+    "program": 78,
+    "name": "Choir Aahs"
+  },
+  {
+    "slot": "D27",
+    "program": 79,
+    "name": "Space Voice"
+  },
+  {
+    "slot": "D28",
+    "program": 80,
+    "name": "Star Voice"
+  },
+  {
+    "slot": "D31",
+    "program": 81,
+    "name": "Brightness"
+  },
+  {
+    "slot": "D32",
+    "program": 82,
+    "name": "Vox Lead"
+  },
+  {
+    "slot": "D33",
+    "program": 83,
+    "name": "Auhbient"
+  },
+  {
+    "slot": "D34",
+    "program": 84,
+    "name": "Auh Luv Rave"
+  },
+  {
+    "slot": "D35",
+    "program": 85,
+    "name": "PCM Life"
+  },
+  {
+    "slot": "D36",
+    "program": 86,
+    "name": "Noisevox"
+  },
+  {
+    "slot": "D37",
+    "program": 87,
+    "name": "Trance Voice"
+  },
+  {
+    "slot": "D38",
+    "program": 88,
+    "name": "Effect Acer"
+  },
+  {
+    "slot": "D41",
+    "program": 89,
+    "name": "Alternative"
+  },
+  {
+    "slot": "D42",
+    "program": 90,
+    "name": "Hard Pure"
+  },
+  {
+    "slot": "D43",
+    "program": 91,
+    "name": "Metal EF"
+  },
+  {
+    "slot": "D44",
+    "program": 92,
+    "name": "Dly Tone"
+  },
+  {
+    "slot": "D45",
+    "program": 93,
+    "name": "Osci Frog"
+  },
+  {
+    "slot": "D46",
+    "program": 94,
+    "name": "Cal + After"
+  },
+  {
+    "slot": "D47",
+    "program": 95,
+    "name": "8b Pad"
+  },
+  {
+    "slot": "D48",
+    "program": 96,
+    "name": "SpaceHighway"
+  },
+  {
+    "slot": "D51",
+    "program": 97,
+    "name": "Trek Storm"
+  },
+  {
+    "slot": "D52",
+    "program": 98,
+    "name": "Abduction"
+  },
+  {
+    "slot": "D53",
+    "program": 99,
+    "name": "1st Contact"
+  },
+  {
+    "slot": "D54",
+    "program": 100,
+    "name": "Ice Cave"
+  },
+  {
+    "slot": "D55",
+    "program": 101,
+    "name": "Rev Cord"
+  },
+  {
+    "slot": "D56",
+    "program": 102,
+    "name": "Blue Random"
+  },
+  {
+    "slot": "D57",
+    "program": 103,
+    "name": "Sync Tone"
+  },
+  {
+    "slot": "D58",
+    "program": 104,
+    "name": "Seq Up"
+  },
+  {
+    "slot": "D61",
+    "program": 105,
+    "name": "SawLFOSaw"
+  },
+  {
+    "slot": "D62",
+    "program": 106,
+    "name": "Calculating"
+  },
+  {
+    "slot": "D63",
+    "program": 107,
+    "name": "Touch EF"
+  },
+  {
+    "slot": "D64",
+    "program": 108,
+    "name": "Welding"
+  },
+  {
+    "slot": "D65",
+    "program": 109,
+    "name": "Press Machin"
+  },
+  {
+    "slot": "D66",
+    "program": 110,
+    "name": "EF Tribe"
+  },
+  {
+    "slot": "D67",
+    "program": 111,
+    "name": "Scratch Alt"
+  },
+  {
+    "slot": "D68",
+    "program": 112,
+    "name": "Analog FX"
+  },
+  {
+    "slot": "D71",
+    "program": 113,
+    "name": "Non TB"
+  },
+  {
+    "slot": "D72",
+    "program": 114,
+    "name": "Nasty Filt"
+  },
+  {
+    "slot": "D73",
+    "program": 115,
+    "name": "Psy-Ence"
+  },
+  {
+    "slot": "D74",
+    "program": 116,
+    "name": "Music Hi"
+  },
+  {
+    "slot": "D75",
+    "program": 117,
+    "name": "Uber Zone"
+  },
+  {
+    "slot": "D76",
+    "program": 118,
+    "name": "Down Gown"
+  },
+  {
+    "slot": "D77",
+    "program": 119,
+    "name": "For Giving"
+  },
+  {
+    "slot": "D78",
+    "program": 120,
+    "name": "Sound Alarm"
+  },
+  {
+    "slot": "D81",
+    "program": 121,
+    "name": "Acid Drone"
+  },
+  {
+    "slot": "D82",
+    "program": 122,
+    "name": "X-Mod"
+  },
+  {
+    "slot": "D83",
+    "program": 123,
+    "name": "X-FM/Org"
+  },
+  {
+    "slot": "D84",
+    "program": 124,
+    "name": "X-FM Bass"
+  },
+  {
+    "slot": "D85",
+    "program": 125,
+    "name": "Hard BD?"
+  },
+  {
+    "slot": "D86",
+    "program": 126,
+    "name": "S&H Voc"
+  },
+  {
+    "slot": "D87",
+    "program": 127,
+    "name": "X-TlkBxBass"
+  },
+  {
+    "slot": "D88",
+    "program": 128,
+    "name": "X-Kick/TB"
+  },
+  {
+    "slot": "E11",
+    "program": 1,
+    "name": "X-Org/Nz"
+  },
+  {
+    "slot": "E12",
+    "program": 2,
+    "name": "X-Pizz/Rng"
+  },
+  {
+    "slot": "E13",
+    "program": 3,
+    "name": "White Noise"
+  },
+  {
+    "slot": "E14",
+    "program": 4,
+    "name": "Pink Noise"
+  },
+  {
+    "slot": "E15",
+    "program": 5,
+    "name": "P5 Noise"
+  },
+  {
+    "slot": "E16",
+    "program": 6,
+    "name": "Toy Noise"
+  },
+  {
+    "slot": "E17",
+    "program": 7,
+    "name": "Rezo Noise"
+  },
+  {
+    "slot": "E18",
+    "program": 8,
+    "name": "Vinyl Noise"
+  },
+  {
+    "slot": "E21",
+    "program": 9,
+    "name": "Tornado Jet"
+  },
+  {
+    "slot": "E22",
+    "program": 10,
+    "name": "Smooth Jet"
+  },
+  {
+    "slot": "E23",
+    "program": 11,
+    "name": "Sweep Noise"
+  },
+  {
+    "slot": "E24",
+    "program": 12,
+    "name": "ModWhtSweep"
+  },
+  {
+    "slot": "E25",
+    "program": 13,
+    "name": "Perk Breath"
+  },
+  {
+    "slot": "E26",
+    "program": 14,
+    "name": "Pink Bomb"
+  },
+  {
+    "slot": "E27",
+    "program": 15,
+    "name": "64voicePiano"
+  },
+  {
+    "slot": "E28",
+    "program": 16,
+    "name": "Ac.Piano 1"
+  },
+  {
+    "slot": "E31",
+    "program": 17,
+    "name": "Ac.Piano 2"
+  },
+  {
+    "slot": "E32",
+    "program": 18,
+    "name": "Epic House"
+  },
+  {
+    "slot": "E33",
+    "program": 19,
+    "name": "Hush Piano"
+  },
+  {
+    "slot": "E34",
+    "program": 20,
+    "name": "Happy Piano"
+  },
+  {
+    "slot": "E35",
+    "program": 21,
+    "name": "BPF Piano"
+  },
+  {
+    "slot": "E36",
+    "program": 22,
+    "name": "Honky-tonk"
+  },
+  {
+    "slot": "E37",
+    "program": 23,
+    "name": "NY Piano+Str"
+  },
+  {
+    "slot": "E38",
+    "program": 24,
+    "name": "Voice Piano"
+  },
+  {
+    "slot": "E41",
+    "program": 25,
+    "name": "Old E.Piano"
+  },
+  {
+    "slot": "E42",
+    "program": 26,
+    "name": "E.Piano 1"
+  },
+  {
+    "slot": "E43",
+    "program": 27,
+    "name": "E.Piano 2"
+  },
+  {
+    "slot": "E44",
+    "program": 28,
+    "name": "Cool Rhodes"
+  },
+  {
+    "slot": "E45",
+    "program": 29,
+    "name": "Psycho EP"
+  },
+  {
+    "slot": "E46",
+    "program": 30,
+    "name": "Trip E.Piano"
+  },
+  {
+    "slot": "E47",
+    "program": 31,
+    "name": "Rotary Rhode"
+  },
+  {
+    "slot": "E48",
+    "program": 32,
+    "name": "EP-Organ"
+  },
+  {
+    "slot": "E51",
+    "program": 33,
+    "name": "Harpsichord"
+  },
+  {
+    "slot": "E52",
+    "program": 34,
+    "name": "Clavi"
+  },
+  {
+    "slot": "E53",
+    "program": 35,
+    "name": "Digi Clavi"
+  },
+  {
+    "slot": "E54",
+    "program": 36,
+    "name": "FM Clavi"
+  },
+  {
+    "slot": "E55",
+    "program": 37,
+    "name": "AnalogClavi1"
+  },
+  {
+    "slot": "E56",
+    "program": 38,
+    "name": "AnalogClavi2"
+  },
+  {
+    "slot": "E57",
+    "program": 39,
+    "name": "Funky Clavi"
+  },
+  {
+    "slot": "E58",
+    "program": 40,
+    "name": "RotaryOrg Sl"
+  },
+  {
+    "slot": "E61",
+    "program": 41,
+    "name": "RotaryOrg Fs"
+  },
+  {
+    "slot": "E62",
+    "program": 42,
+    "name": "Gospel Spin"
+  },
+  {
+    "slot": "E63",
+    "program": 43,
+    "name": "L Org F"
+  },
+  {
+    "slot": "E64",
+    "program": 44,
+    "name": "Organ 1"
+  },
+  {
+    "slot": "E65",
+    "program": 45,
+    "name": "Lp-Hp Organ"
+  },
+  {
+    "slot": "E66",
+    "program": 46,
+    "name": "Organ 2"
+  },
+  {
+    "slot": "E67",
+    "program": 47,
+    "name": "Percsv Organ"
+  },
+  {
+    "slot": "E68",
+    "program": 48,
+    "name": "Ballad B"
+  },
+  {
+    "slot": "E71",
+    "program": 49,
+    "name": "FM Club Org"
+  },
+  {
+    "slot": "E72",
+    "program": 50,
+    "name": "Pop Organ"
+  },
+  {
+    "slot": "E73",
+    "program": 51,
+    "name": "Cheese Organ"
+  },
+  {
+    "slot": "E74",
+    "program": 52,
+    "name": "Reed Organ"
+  },
+  {
+    "slot": "E75",
+    "program": 53,
+    "name": "Telstar"
+  },
+  {
+    "slot": "E76",
+    "program": 54,
+    "name": "Church Org"
+  },
+  {
+    "slot": "E77",
+    "program": 55,
+    "name": "Organ Bass"
+  },
+  {
+    "slot": "E78",
+    "program": 56,
+    "name": "Strict Organ"
+  },
+  {
+    "slot": "E81",
+    "program": 57,
+    "name": "SmkyChrd Org"
+  },
+  {
+    "slot": "E82",
+    "program": 58,
+    "name": "Sweep Organ"
+  },
+  {
+    "slot": "E83",
+    "program": 59,
+    "name": "Accordion"
+  },
+  {
+    "slot": "E84",
+    "program": 60,
+    "name": "Vibraphone"
+  },
+  {
+    "slot": "E85",
+    "program": 61,
+    "name": "FM Marimba"
+  },
+  {
+    "slot": "E86",
+    "program": 62,
+    "name": "Marimba"
+  },
+  {
+    "slot": "E87",
+    "program": 63,
+    "name": "Xylophone"
+  },
+  {
+    "slot": "E88",
+    "program": 64,
+    "name": "Balaphone"
+  },
+  {
+    "slot": "F11",
+    "program": 65,
+    "name": "Timpani"
+  },
+  {
+    "slot": "F12",
+    "program": 66,
+    "name": "Steel Drum"
+  },
+  {
+    "slot": "F13",
+    "program": 67,
+    "name": "Digi Bell"
+  },
+  {
+    "slot": "F14",
+    "program": 68,
+    "name": "Acid Perc"
+  },
+  {
+    "slot": "F15",
+    "program": 69,
+    "name": "MetaL-SD"
+  },
+  {
+    "slot": "F16",
+    "program": 70,
+    "name": "Classy Pulse"
+  },
+  {
+    "slot": "F17",
+    "program": 71,
+    "name": "Glockenspiel"
+  },
+  {
+    "slot": "F18",
+    "program": 72,
+    "name": "Fanta Bell"
+  },
+  {
+    "slot": "F21",
+    "program": 73,
+    "name": "Crystal"
+  },
+  {
+    "slot": "F22",
+    "program": 74,
+    "name": "Tubular-Bell"
+  },
+  {
+    "slot": "F23",
+    "program": 75,
+    "name": "Shank Bells"
+  },
+  {
+    "slot": "F24",
+    "program": 76,
+    "name": "MKS-30 Melts"
+  },
+  {
+    "slot": "F25",
+    "program": 77,
+    "name": "Trip Lead"
+  },
+  {
+    "slot": "F26",
+    "program": 78,
+    "name": "Steel-Str.Gt"
+  },
+  {
+    "slot": "F27",
+    "program": 79,
+    "name": "Clean Gtr"
+  },
+  {
+    "slot": "F28",
+    "program": 80,
+    "name": "Jazz Gtr 1"
+  },
+  {
+    "slot": "F31",
+    "program": 81,
+    "name": "Jazz Gtr 2"
+  },
+  {
+    "slot": "F32",
+    "program": 82,
+    "name": "Muted Gtr"
+  },
+  {
+    "slot": "F33",
+    "program": 83,
+    "name": "Lo-Fi Gtr"
+  },
+  {
+    "slot": "F34",
+    "program": 84,
+    "name": "Terror Dome"
+  },
+  {
+    "slot": "F35",
+    "program": 85,
+    "name": "Psycho-G"
+  },
+  {
+    "slot": "F36",
+    "program": 86,
+    "name": "Dist Gtr Chd"
+  },
+  {
+    "slot": "F37",
+    "program": 87,
+    "name": "Going Bald"
+  },
+  {
+    "slot": "F38",
+    "program": 88,
+    "name": "Gt.Harmonic1"
+  },
+  {
+    "slot": "F41",
+    "program": 89,
+    "name": "Gt.Harmonic2"
+  },
+  {
+    "slot": "F42",
+    "program": 90,
+    "name": "Shafted Gtr"
+  },
+  {
+    "slot": "F43",
+    "program": 91,
+    "name": "WahGT 2 Menu"
+  },
+  {
+    "slot": "F44",
+    "program": 92,
+    "name": "Gtr Up"
+  },
+  {
+    "slot": "F45",
+    "program": 93,
+    "name": "Gtr Down"
+  },
+  {
+    "slot": "F46",
+    "program": 94,
+    "name": "Gtr Sweep"
+  },
+  {
+    "slot": "F47",
+    "program": 95,
+    "name": "Orch Gtr"
+  },
+  {
+    "slot": "F48",
+    "program": 96,
+    "name": "Brass"
+  },
+  {
+    "slot": "F51",
+    "program": 97,
+    "name": "Bright Brass"
+  },
+  {
+    "slot": "F52",
+    "program": 98,
+    "name": "Hush Brass"
+  },
+  {
+    "slot": "F53",
+    "program": 99,
+    "name": "Synth Brass1"
+  },
+  {
+    "slot": "F54",
+    "program": 100,
+    "name": "Synth Brass2"
+  },
+  {
+    "slot": "F55",
+    "program": 101,
+    "name": "Synth Brass3"
+  },
+  {
+    "slot": "F56",
+    "program": 102,
+    "name": "Syn Brs Lead"
+  },
+  {
+    "slot": "F57",
+    "program": 103,
+    "name": "Obilator"
+  },
+  {
+    "slot": "F58",
+    "program": 104,
+    "name": "OpenUp Brass"
+  },
+  {
+    "slot": "F61",
+    "program": 105,
+    "name": "Brass Fall"
+  },
+  {
+    "slot": "F62",
+    "program": 106,
+    "name": "Trumpet"
+  },
+  {
+    "slot": "F63",
+    "program": 107,
+    "name": "MutedTrumpet"
+  },
+  {
+    "slot": "F64",
+    "program": 108,
+    "name": "Soprano Sax"
+  },
+  {
+    "slot": "F65",
+    "program": 109,
+    "name": "Alto Sax"
+  },
+  {
+    "slot": "F66",
+    "program": 110,
+    "name": "Baritone Sax"
+  },
+  {
+    "slot": "F67",
+    "program": 111,
+    "name": "SlideBiteSax"
+  },
+  {
+    "slot": "F68",
+    "program": 112,
+    "name": "Sax & Tp"
+  },
+  {
+    "slot": "F71",
+    "program": 113,
+    "name": "Tuba"
+  },
+  {
+    "slot": "F72",
+    "program": 114,
+    "name": "Syn F.Horn"
+  },
+  {
+    "slot": "F73",
+    "program": 115,
+    "name": "Oboe"
+  },
+  {
+    "slot": "F74",
+    "program": 116,
+    "name": "Whistle"
+  },
+  {
+    "slot": "F75",
+    "program": 117,
+    "name": "Ocarina"
+  },
+  {
+    "slot": "F76",
+    "program": 118,
+    "name": "Recorder"
+  },
+  {
+    "slot": "F77",
+    "program": 119,
+    "name": "Jazz SynLead"
+  },
+  {
+    "slot": "F78",
+    "program": 120,
+    "name": "Solo Flute"
+  },
+  {
+    "slot": "F81",
+    "program": 121,
+    "name": "Pan Flute"
+  },
+  {
+    "slot": "F82",
+    "program": 122,
+    "name": "Bottle Blow"
+  },
+  {
+    "slot": "F83",
+    "program": 123,
+    "name": "Funky Pipe"
+  },
+  {
+    "slot": "F84",
+    "program": 124,
+    "name": "Breath Noise"
+  },
+  {
+    "slot": "F85",
+    "program": 125,
+    "name": "Shakuhachi"
+  },
+  {
+    "slot": "F86",
+    "program": 126,
+    "name": "Sitar 1"
+  },
+  {
+    "slot": "F87",
+    "program": 127,
+    "name": "Sitar 2"
+  },
+  {
+    "slot": "F88",
+    "program": 128,
+    "name": "Santur"
+  },
+  {
+    "slot": "G11",
+    "program": 1,
+    "name": "Kalimba"
+  },
+  {
+    "slot": "G12",
+    "program": 2,
+    "name": "Bagpipes"
+  },
+  {
+    "slot": "G13",
+    "program": 3,
+    "name": "PnoBendM7-m7"
+  },
+  {
+    "slot": "G14",
+    "program": 4,
+    "name": "Org Chd m7"
+  },
+  {
+    "slot": "G15",
+    "program": 5,
+    "name": "BalapChd 9th"
+  },
+  {
+    "slot": "G16",
+    "program": 6,
+    "name": "Wah Gtr Hit"
+  },
+  {
+    "slot": "G17",
+    "program": 7,
+    "name": "Orch Hit 1"
+  },
+  {
+    "slot": "G18",
+    "program": 8,
+    "name": "Orch Hit 2"
+  },
+  {
+    "slot": "G21",
+    "program": 9,
+    "name": "Rave-X-Tasy"
+  },
+  {
+    "slot": "G22",
+    "program": 10,
+    "name": "Philly Hit 1"
+  },
+  {
+    "slot": "G23",
+    "program": 11,
+    "name": "Philly Hit 2"
+  },
+  {
+    "slot": "G24",
+    "program": 12,
+    "name": "Attack Hit"
+  },
+  {
+    "slot": "G25",
+    "program": 13,
+    "name": "Funky Hit"
+  },
+  {
+    "slot": "G26",
+    "program": 14,
+    "name": "Tekno ChdHit"
+  },
+  {
+    "slot": "G27",
+    "program": 15,
+    "name": "Dist Hit"
+  },
+  {
+    "slot": "G28",
+    "program": 16,
+    "name": "Glasgow Hit"
+  },
+  {
+    "slot": "G31",
+    "program": 17,
+    "name": "Happy Hit"
+  },
+  {
+    "slot": "G32",
+    "program": 18,
+    "name": "Scene Hit 1"
+  },
+  {
+    "slot": "G33",
+    "program": 19,
+    "name": "Scene Hit 2"
+  },
+  {
+    "slot": "G34",
+    "program": 20,
+    "name": "Drill Hit"
+  },
+  {
+    "slot": "G35",
+    "program": 21,
+    "name": "Gaia Message"
+  },
+  {
+    "slot": "G36",
+    "program": 22,
+    "name": "Rezo Perc"
+  },
+  {
+    "slot": "G37",
+    "program": 23,
+    "name": "Syn Perc"
+  },
+  {
+    "slot": "G38",
+    "program": 24,
+    "name": "MG Blip"
+  },
+  {
+    "slot": "G41",
+    "program": 25,
+    "name": "Rev Blip"
+  },
+  {
+    "slot": "G42",
+    "program": 26,
+    "name": "Air Blip"
+  },
+  {
+    "slot": "G43",
+    "program": 27,
+    "name": "Radical Perc"
+  },
+  {
+    "slot": "G44",
+    "program": 28,
+    "name": "Machine"
+  },
+  {
+    "slot": "G45",
+    "program": 29,
+    "name": "Metal Hit"
+  },
+  {
+    "slot": "G46",
+    "program": 30,
+    "name": "Tanz Devil"
+  },
+  {
+    "slot": "G47",
+    "program": 31,
+    "name": "Headz Direkt"
+  },
+  {
+    "slot": "G48",
+    "program": 32,
+    "name": "ShoppingCart"
+  },
+  {
+    "slot": "G51",
+    "program": 33,
+    "name": "Noisy Drill"
+  },
+  {
+    "slot": "G52",
+    "program": 34,
+    "name": "Thump Bounce"
+  },
+  {
+    "slot": "G53",
+    "program": 35,
+    "name": "Tape Rewind"
+  },
+  {
+    "slot": "G54",
+    "program": 36,
+    "name": "Stop"
+  },
+  {
+    "slot": "G55",
+    "program": 37,
+    "name": "Ao!"
+  },
+  {
+    "slot": "G56",
+    "program": 38,
+    "name": "Ha!"
+  },
+  {
+    "slot": "G57",
+    "program": 39,
+    "name": "Seashore"
+  },
+  {
+    "slot": "G58",
+    "program": 40,
+    "name": "Bird"
+  },
+  {
+    "slot": "G61",
+    "program": 41,
+    "name": "Telephone"
+  },
+  {
+    "slot": "G62",
+    "program": 42,
+    "name": "Helicopter"
+  },
+  {
+    "slot": "G63",
+    "program": 43,
+    "name": "Applause"
+  },
+  {
+    "slot": "G64",
+    "program": 44,
+    "name": "Gun Shot"
+  },
+  {
+    "slot": "G65",
+    "program": 45,
+    "name": "Machine Gun"
+  },
+  {
+    "slot": "G66",
+    "program": 46,
+    "name": "Laser Gun"
+  },
+  {
+    "slot": "G67",
+    "program": 47,
+    "name": "Sci-Fi Laser"
+  },
+  {
+    "slot": "G68",
+    "program": 48,
+    "name": "Breath"
+  },
+  {
+    "slot": "G71",
+    "program": 49,
+    "name": "Rain"
+  },
+  {
+    "slot": "G72",
+    "program": 50,
+    "name": "Siren"
+  },
+  {
+    "slot": "G73",
+    "program": 51,
+    "name": "TR909 Tom"
+  },
+  {
+    "slot": "G74",
+    "program": 52,
+    "name": "TR808 Tom"
+  },
+  {
+    "slot": "G75",
+    "program": 53,
+    "name": "Syn Tom 1"
+  },
+  {
+    "slot": "G76",
+    "program": 54,
+    "name": "Syn Tom 2"
+  },
+  {
+    "slot": "G77",
+    "program": 55,
+    "name": "Old Syn Tom"
+  },
+  {
+    "slot": "G78",
+    "program": 56,
+    "name": "Taiko"
+  },
+  {
+    "slot": "G81",
+    "program": 57,
+    "name": "Slow Down"
+  },
+  {
+    "slot": "G82",
+    "program": 58,
+    "name": "Boom Drop"
+  },
+  {
+    "slot": "G83",
+    "program": 59,
+    "name": "B-Tom-D"
+  },
+  {
+    "slot": "G84",
+    "program": 60,
+    "name": "Mr.Bong Bass"
+  },
+  {
+    "slot": "G85",
+    "program": 61,
+    "name": "Friends of 0"
+  },
+  {
+    "slot": "G86",
+    "program": 62,
+    "name": "Latin Perc"
+  },
+  {
+    "slot": "G87",
+    "program": 63,
+    "name": "Bongo Fury"
+  },
+  {
+    "slot": "G88",
+    "program": 64,
+    "name": "High Timbale"
+  },
+  {
+    "slot": "H11",
+    "program": 65,
+    "name": "MutePandeiro"
+  },
+  {
+    "slot": "H12",
+    "program": 66,
+    "name": "Open Surdo"
+  },
+  {
+    "slot": "H13",
+    "program": 67,
+    "name": "Brazil Perc"
+  },
+  {
+    "slot": "H14",
+    "program": 68,
+    "name": "Tablabaya"
+  },
+  {
+    "slot": "H15",
+    "program": 69,
+    "name": "Mute Cuica"
+  },
+  {
+    "slot": "H16",
+    "program": 70,
+    "name": "Long Whistle"
+  },
+  {
+    "slot": "H17",
+    "program": 71,
+    "name": "Agogo"
+  },
+  {
+    "slot": "H18",
+    "program": 72,
+    "name": "Short Tamb"
+  },
+  {
+    "slot": "H21",
+    "program": 73,
+    "name": "808 Cowbell"
+  },
+  {
+    "slot": "H22",
+    "program": 74,
+    "name": "CR78 Cowbell"
+  },
+  {
+    "slot": "H23",
+    "program": 75,
+    "name": "CR78 Beat"
+  },
+  {
+    "slot": "H24",
+    "program": 76,
+    "name": "Wind-Chime"
+  },
+  {
+    "slot": "H25",
+    "program": 77,
+    "name": "Rim Shot"
+  },
+  {
+    "slot": "H26",
+    "program": 78,
+    "name": "TR909 Rim"
+  },
+  {
+    "slot": "H27",
+    "program": 79,
+    "name": "Hyoshigi"
+  },
+  {
+    "slot": "H28",
+    "program": 80,
+    "name": "TR626 Shaker"
+  },
+  {
+    "slot": "H31",
+    "program": 81,
+    "name": "727 Quijada"
+  },
+  {
+    "slot": "H32",
+    "program": 82,
+    "name": "Real CH"
+  },
+  {
+    "slot": "H33",
+    "program": 83,
+    "name": "TR909 OH"
+  },
+  {
+    "slot": "H34",
+    "program": 84,
+    "name": "Syn OH"
+  },
+  {
+    "slot": "H35",
+    "program": 85,
+    "name": "TR909 Crash"
+  },
+  {
+    "slot": "H36",
+    "program": 86,
+    "name": "Reverse Cym"
+  },
+  {
+    "slot": "H37",
+    "program": 87,
+    "name": "Asian Gong"
+  },
+  {
+    "slot": "H38",
+    "program": 88,
+    "name": "TR808 Clap"
+  },
+  {
+    "slot": "H41",
+    "program": 89,
+    "name": "Down Clap"
+  },
+  {
+    "slot": "H42",
+    "program": 90,
+    "name": "Clap Tail"
+  },
+  {
+    "slot": "H43",
+    "program": 91,
+    "name": "Rap&Real Clp"
+  },
+  {
+    "slot": "H44",
+    "program": 92,
+    "name": "Maddening"
+  },
+  {
+    "slot": "H45",
+    "program": 93,
+    "name": "TR909 Snare"
+  },
+  {
+    "slot": "H46",
+    "program": 94,
+    "name": "TR808 Snare"
+  },
+  {
+    "slot": "H47",
+    "program": 95,
+    "name": "House Snare"
+  },
+  {
+    "slot": "H48",
+    "program": 96,
+    "name": "Jungle Snr 1"
+  },
+  {
+    "slot": "H51",
+    "program": 97,
+    "name": "Jungle Snr 2"
+  },
+  {
+    "slot": "H52",
+    "program": 98,
+    "name": "TR808 Kick"
+  },
+  {
+    "slot": "H53",
+    "program": 99,
+    "name": "Plastic BD"
+  },
+  {
+    "slot": "H54",
+    "program": 100,
+    "name": "Gate Kick"
+  },
+  {
+    "slot": "H55",
+    "program": 101,
+    "name": "Jungle Kick"
+  },
+  {
+    "slot": "H56",
+    "program": 102,
+    "name": "Scrtch/Vo Mn"
+  },
+  {
+    "slot": "H57",
+    "program": 103,
+    "name": "Flexi Vox Mn"
+  },
+  {
+    "slot": "H58",
+    "program": 104,
+    "name": "Hit Menu"
+  },
+  {
+    "slot": "H61",
+    "program": 105,
+    "name": "Indust Menu"
+  },
+  {
+    "slot": "H62",
+    "program": 106,
+    "name": "Tom Menu"
+  },
+  {
+    "slot": "H63",
+    "program": 107,
+    "name": "Percus1 Menu"
+  },
+  {
+    "slot": "H64",
+    "program": 108,
+    "name": "Percus2 Menu"
+  },
+  {
+    "slot": "H65",
+    "program": 109,
+    "name": "Cowbell Menu"
+  },
+  {
+    "slot": "H66",
+    "program": 110,
+    "name": "Shaker+ Menu"
+  },
+  {
+    "slot": "H67",
+    "program": 111,
+    "name": "Rim Menu"
+  },
+  {
+    "slot": "H68",
+    "program": 112,
+    "name": "Cymbal Menu"
+  },
+  {
+    "slot": "H71",
+    "program": 113,
+    "name": "CHH 1 Menu"
+  },
+  {
+    "slot": "H72",
+    "program": 114,
+    "name": "CHH 2 Menu"
+  },
+  {
+    "slot": "H73",
+    "program": 115,
+    "name": "PHH Menu"
+  },
+  {
+    "slot": "H74",
+    "program": 116,
+    "name": "OHH 1 Menu"
+  },
+  {
+    "slot": "H75",
+    "program": 117,
+    "name": "OHH 2 Menu"
+  },
+  {
+    "slot": "H76",
+    "program": 118,
+    "name": "Clap 1 Menu"
+  },
+  {
+    "slot": "H77",
+    "program": 119,
+    "name": "Clap 2 Menu"
+  },
+  {
+    "slot": "H78",
+    "program": 120,
+    "name": "Snare 1 Menu"
+  },
+  {
+    "slot": "H81",
+    "program": 121,
+    "name": "Snare 2 Menu"
+  },
+  {
+    "slot": "H82",
+    "program": 122,
+    "name": "Snare 3 Menu"
+  },
+  {
+    "slot": "H83",
+    "program": 123,
+    "name": "Snare 4 Menu"
+  },
+  {
+    "slot": "H84",
+    "program": 124,
+    "name": "Snare 5 Menu"
+  },
+  {
+    "slot": "H85",
+    "program": 125,
+    "name": "Snare 6 Menu"
+  },
+  {
+    "slot": "H86",
+    "program": 126,
+    "name": "Kick 1 Menu"
+  },
+  {
+    "slot": "H87",
+    "program": 127,
+    "name": "Kick 2 Menu"
+  },
+  {
+    "slot": "H88",
+    "program": 128,
+    "name": "Kick 3 Menu"
+  },
+  {
+    "slot": "I11",
+    "program": 1,
+    "name": "Ac.Piano 3"
+  },
+  {
+    "slot": "I12",
+    "program": 2,
+    "name": "Ac.Piano 4"
+  },
+  {
+    "slot": "I13",
+    "program": 3,
+    "name": "St.Ac.Piano"
+  },
+  {
+    "slot": "I14",
+    "program": 4,
+    "name": "Bright Piano"
+  },
+  {
+    "slot": "I15",
+    "program": 5,
+    "name": "Metal Piano"
+  },
+  {
+    "slot": "I16",
+    "program": 6,
+    "name": "Ac.Pno & Str"
+  },
+  {
+    "slot": "I17",
+    "program": 7,
+    "name": "PianoStack 1"
+  },
+  {
+    "slot": "I18",
+    "program": 8,
+    "name": "PianoStack 2"
+  },
+  {
+    "slot": "I21",
+    "program": 9,
+    "name": "Rhodes"
+  },
+  {
+    "slot": "I22",
+    "program": 10,
+    "name": "Hard Rhodes"
+  },
+  {
+    "slot": "I23",
+    "program": 11,
+    "name": "Tremolo EP"
+  },
+  {
+    "slot": "I24",
+    "program": 12,
+    "name": "Sine Rhodes"
+  },
+  {
+    "slot": "I25",
+    "program": 13,
+    "name": "MIDI E.Piano"
+  },
+  {
+    "slot": "I26",
+    "program": 14,
+    "name": "Cellesta"
+  },
+  {
+    "slot": "I27",
+    "program": 15,
+    "name": "Key Stack"
+  },
+  {
+    "slot": "I28",
+    "program": 16,
+    "name": "Tria Bells"
+  },
+  {
+    "slot": "I31",
+    "program": 17,
+    "name": "Harpsichord2"
+  },
+  {
+    "slot": "I32",
+    "program": 18,
+    "name": "Harpsi 8&4"
+  },
+  {
+    "slot": "I33",
+    "program": 19,
+    "name": "Clavi 2"
+  },
+  {
+    "slot": "I34",
+    "program": 20,
+    "name": "Clavi 3"
+  },
+  {
+    "slot": "I35",
+    "program": 21,
+    "name": "E.Organ 1"
+  },
+  {
+    "slot": "I36",
+    "program": 22,
+    "name": "E.Organ 2"
+  },
+  {
+    "slot": "I37",
+    "program": 23,
+    "name": "E.Organ 3"
+  },
+  {
+    "slot": "I38",
+    "program": 24,
+    "name": "E.Organ 4"
+  },
+  {
+    "slot": "I41",
+    "program": 25,
+    "name": "E.Organ 5"
+  },
+  {
+    "slot": "I42",
+    "program": 26,
+    "name": "Positive Org"
+  },
+  {
+    "slot": "I43",
+    "program": 27,
+    "name": "Pipe Organ"
+  },
+  {
+    "slot": "I44",
+    "program": 28,
+    "name": "F.Accordion1"
+  },
+  {
+    "slot": "I45",
+    "program": 29,
+    "name": "F.Accordion2"
+  },
+  {
+    "slot": "I46",
+    "program": 30,
+    "name": "Bandoneon"
+  },
+  {
+    "slot": "I47",
+    "program": 31,
+    "name": "Harmonica"
+  },
+  {
+    "slot": "I48",
+    "program": 32,
+    "name": "Bright Harmo"
+  },
+  {
+    "slot": "I51",
+    "program": 33,
+    "name": "Nylon Gtr 1"
+  },
+  {
+    "slot": "I52",
+    "program": 34,
+    "name": "Nylon Gtr 2"
+  },
+  {
+    "slot": "I53",
+    "program": 35,
+    "name": "NylonGtr /SW"
+  },
+  {
+    "slot": "I54",
+    "program": 36,
+    "name": "NylnGtr&Str1"
+  },
+  {
+    "slot": "I55",
+    "program": 37,
+    "name": "NylnGtr&Str2"
+  },
+  {
+    "slot": "I56",
+    "program": 38,
+    "name": "6Gtr Harm"
+  },
+  {
+    "slot": "I57",
+    "program": 39,
+    "name": "Mute/Pop Gtr"
+  },
+  {
+    "slot": "I58",
+    "program": 40,
+    "name": "Mute Guitar"
+  },
+  {
+    "slot": "I61",
+    "program": 41,
+    "name": "Pop Guitar"
+  },
+  {
+    "slot": "I62",
+    "program": 42,
+    "name": "Far Dist Gtr"
+  },
+  {
+    "slot": "I63",
+    "program": 43,
+    "name": "Gtr Fret Nz"
+  },
+  {
+    "slot": "I64",
+    "program": 44,
+    "name": "Guitar FX"
+  },
+  {
+    "slot": "I65",
+    "program": 45,
+    "name": "Harp 1"
+  },
+  {
+    "slot": "I66",
+    "program": 46,
+    "name": "Harp 2"
+  },
+  {
+    "slot": "I67",
+    "program": 47,
+    "name": "Harp Pad"
+  },
+  {
+    "slot": "I68",
+    "program": 48,
+    "name": "Koto"
+  },
+  {
+    "slot": "I71",
+    "program": 49,
+    "name": "Shamisen"
+  },
+  {
+    "slot": "I72",
+    "program": 50,
+    "name": "Sitar/Drone"
+  },
+  {
+    "slot": "I73",
+    "program": 51,
+    "name": "Sitar 3"
+  },
+  {
+    "slot": "I74",
+    "program": 52,
+    "name": "Sitar Drone"
+  },
+  {
+    "slot": "I75",
+    "program": 53,
+    "name": "Santur 2"
+  },
+  {
+    "slot": "I76",
+    "program": 54,
+    "name": "Harp&Santur"
+  },
+  {
+    "slot": "I77",
+    "program": 55,
+    "name": "IndianUnison"
+  },
+  {
+    "slot": "I78",
+    "program": 56,
+    "name": "Steel Stack"
+  },
+  {
+    "slot": "I81",
+    "program": 57,
+    "name": "St.Strings 1"
+  },
+  {
+    "slot": "I82",
+    "program": 58,
+    "name": "St.Strings 2"
+  },
+  {
+    "slot": "I83",
+    "program": 59,
+    "name": "Mono Strings"
+  },
+  {
+    "slot": "I84",
+    "program": 60,
+    "name": "MarcatoStr 1"
+  },
+  {
+    "slot": "I85",
+    "program": 61,
+    "name": "MarcatoStr 2"
+  },
+  {
+    "slot": "I86",
+    "program": 62,
+    "name": "St.Slow Str"
+  },
+  {
+    "slot": "I87",
+    "program": 63,
+    "name": "Oct. Strings"
+  },
+  {
+    "slot": "I88",
+    "program": 64,
+    "name": "Film Octaves"
+  },
+  {
+    "slot": "J11",
+    "program": 65,
+    "name": "LoFi Strings"
+  },
+  {
+    "slot": "J12",
+    "program": 66,
+    "name": "Strings&Chor"
+  },
+  {
+    "slot": "J13",
+    "program": 67,
+    "name": "Hybrid Str 1"
+  },
+  {
+    "slot": "J14",
+    "program": 68,
+    "name": "Hybrid Str 2"
+  },
+  {
+    "slot": "J15",
+    "program": 69,
+    "name": "Str Stack"
+  },
+  {
+    "slot": "J16",
+    "program": 70,
+    "name": "Chambers 1"
+  },
+  {
+    "slot": "J17",
+    "program": 71,
+    "name": "Chambers 2"
+  },
+  {
+    "slot": "J18",
+    "program": 72,
+    "name": "Str+Cello 1"
+  },
+  {
+    "slot": "J21",
+    "program": 73,
+    "name": "Str+Cello 2"
+  },
+  {
+    "slot": "J22",
+    "program": 74,
+    "name": "Violin 2"
+  },
+  {
+    "slot": "J23",
+    "program": 75,
+    "name": "Violin 3"
+  },
+  {
+    "slot": "J24",
+    "program": 76,
+    "name": "Viola"
+  },
+  {
+    "slot": "J25",
+    "program": 77,
+    "name": "Cello"
+  },
+  {
+    "slot": "J26",
+    "program": 78,
+    "name": "Contrabass 2"
+  },
+  {
+    "slot": "J27",
+    "program": 79,
+    "name": "BrassSect. 1"
+  },
+  {
+    "slot": "J28",
+    "program": 80,
+    "name": "BrassSect. 2"
+  },
+  {
+    "slot": "J31",
+    "program": 81,
+    "name": "4 Trumpets"
+  },
+  {
+    "slot": "J32",
+    "program": 82,
+    "name": "Sax Sect."
+  },
+  {
+    "slot": "J33",
+    "program": 83,
+    "name": "Soft Brass"
+  },
+  {
+    "slot": "J34",
+    "program": 84,
+    "name": "D50 Brass"
+  },
+  {
+    "slot": "J35",
+    "program": 85,
+    "name": "Hybrid Brass"
+  },
+  {
+    "slot": "J36",
+    "program": 86,
+    "name": "Hybrid Bone"
+  },
+  {
+    "slot": "J37",
+    "program": 87,
+    "name": "Rugby Horn"
+  },
+  {
+    "slot": "J38",
+    "program": 88,
+    "name": "Speed Trom"
+  },
+  {
+    "slot": "J41",
+    "program": 89,
+    "name": "Tp & Tb"
+  },
+  {
+    "slot": "J42",
+    "program": 90,
+    "name": "Trumpet 2"
+  },
+  {
+    "slot": "J43",
+    "program": 91,
+    "name": "Trumpet SW"
+  },
+  {
+    "slot": "J44",
+    "program": 92,
+    "name": "Strong Tp"
+  },
+  {
+    "slot": "J45",
+    "program": 93,
+    "name": "Trombone"
+  },
+  {
+    "slot": "J46",
+    "program": 94,
+    "name": "Tuba 2"
+  },
+  {
+    "slot": "J47",
+    "program": 95,
+    "name": "F.Horn"
+  },
+  {
+    "slot": "J48",
+    "program": 96,
+    "name": "Horn Lead"
+  },
+  {
+    "slot": "J51",
+    "program": 97,
+    "name": "Horn Pad 1"
+  },
+  {
+    "slot": "J52",
+    "program": 98,
+    "name": "Horn Pad 2"
+  },
+  {
+    "slot": "J53",
+    "program": 99,
+    "name": "T.Sax SW"
+  },
+  {
+    "slot": "J54",
+    "program": 100,
+    "name": "Oboe 2"
+  },
+  {
+    "slot": "J55",
+    "program": 101,
+    "name": "Oboe & Flt"
+  },
+  {
+    "slot": "J56",
+    "program": 102,
+    "name": "Clarinet"
+  },
+  {
+    "slot": "J57",
+    "program": 103,
+    "name": "Oboe & Cla"
+  },
+  {
+    "slot": "J58",
+    "program": 104,
+    "name": "Oboe&Cla&Flt"
+  },
+  {
+    "slot": "J61",
+    "program": 105,
+    "name": "7th Flute Ld"
+  },
+  {
+    "slot": "J62",
+    "program": 106,
+    "name": "X Pipe"
+  },
+  {
+    "slot": "J63",
+    "program": 107,
+    "name": "Digi Pad 1"
+  },
+  {
+    "slot": "J64",
+    "program": 108,
+    "name": "Rhodes Pad"
+  },
+  {
+    "slot": "J65",
+    "program": 109,
+    "name": "Digi Pad 2"
+  },
+  {
+    "slot": "J66",
+    "program": 110,
+    "name": "5th Pad 305"
+  },
+  {
+    "slot": "J67",
+    "program": 111,
+    "name": "Soundtrk 305"
+  },
+  {
+    "slot": "J68",
+    "program": 112,
+    "name": "PianoFX Pad"
+  },
+  {
+    "slot": "J71",
+    "program": 113,
+    "name": "RND Str Pad"
+  },
+  {
+    "slot": "J72",
+    "program": 114,
+    "name": "HiPass Str"
+  },
+  {
+    "slot": "J73",
+    "program": 115,
+    "name": "Sweeping Str"
+  },
+  {
+    "slot": "J74",
+    "program": 116,
+    "name": "Sweep Saws"
+  },
+  {
+    "slot": "J75",
+    "program": 117,
+    "name": "Strobe 305"
+  },
+  {
+    "slot": "J76",
+    "program": 118,
+    "name": "Babble"
+  },
+  {
+    "slot": "J77",
+    "program": 119,
+    "name": "Sweeping"
+  },
+  {
+    "slot": "J78",
+    "program": 120,
+    "name": "SF Alert"
+  },
+  {
+    "slot": "J81",
+    "program": 121,
+    "name": "Noise Hit"
+  },
+  {
+    "slot": "J82",
+    "program": 122,
+    "name": "Chord Hit"
+  },
+  {
+    "slot": "J83",
+    "program": 123,
+    "name": "Timpani 2"
+  },
+  {
+    "slot": "J84",
+    "program": 124,
+    "name": "Taiko Menu"
+  },
+  {
+    "slot": "J85",
+    "program": 125,
+    "name": "Dolak Menu"
+  },
+  {
+    "slot": "J86",
+    "program": 126,
+    "name": "Tabla Menu"
+  },
+  {
+    "slot": "J87",
+    "program": 127,
+    "name": "China Menu"
+  },
+  {
+    "slot": "J88",
+    "program": 128,
+    "name": "Drum Menu"
+  }
+]

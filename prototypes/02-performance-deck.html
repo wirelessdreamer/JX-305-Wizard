@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JX-305 Performance Deck Prototype</title>
+    <style>
+      :root { font-family: Inter, system-ui, sans-serif; color: #f2f0e8; background:#121314; --panel:#1b1d1f; --line:#353a40; --green:#76d672; --amber:#f1bc52; --red:#ee6f64; --cyan:#62c7d9; --muted:#aeb0aa; }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 14px; }
+      .deck { min-height: calc(100vh - 28px); display: grid; grid-template-rows: auto 1fr auto; gap: 12px; }
+      header, footer, .grid, .strip { background: var(--panel); border:1px solid var(--line); border-radius:8px; }
+      header { min-height:78px; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px; }
+      h1, h2, p { margin:0; letter-spacing:0; }
+      .meters { display:flex; gap:8px; flex-wrap:wrap; }
+      .pill { min-height:36px; display:inline-flex; align-items:center; padding:7px 11px; border:1px solid var(--line); border-radius:999px; color:var(--muted); background:#111315; }
+      button { font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:#23272b; cursor:pointer; }
+      .grid { display:grid; grid-template-columns: repeat(4, minmax(140px, 1fr)); gap:10px; padding:10px; }
+      .pad { min-height:155px; display:grid; grid-template-rows:auto 1fr auto; align-items:start; padding:14px; text-align:left; }
+      .pad.active { background: var(--green); color:#111315; border-color:var(--green); }
+      .slot { font-size:13px; font-weight:800; color:var(--cyan); }
+      .pad.active .slot { color:#111315; }
+      .name { align-self:center; font-size:26px; line-height:1.05; font-weight:900; overflow-wrap:anywhere; }
+      .meta { color:var(--muted); font-size:13px; }
+      .pad.active .meta { color:#293024; }
+      .strip { display:grid; grid-template-columns:1fr auto auto auto; align-items:center; gap:10px; padding:10px; }
+      .favorites { display:flex; gap:8px; overflow:auto; }
+      .favorites button { min-width:130px; min-height:44px; }
+      .command { min-width:108px; min-height:48px; font-weight:800; }
+      .danger { background:var(--red); color:#111315; border-color:var(--red); }
+      .warm { background:var(--amber); color:#111315; border-color:var(--amber); }
+      @media (max-width:900px){ .grid{grid-template-columns:repeat(2,1fr);} .strip{grid-template-columns:1fr;} }
+    </style>
+  </head>
+  <body>
+    <div class="deck">
+      <header>
+        <div><h1>Performance Deck</h1><p class="meta">Large touch targets for stage and couch browsing</p></div>
+        <div class="meters"><span class="pill" id="status">MIDI mock</span><span class="pill">Part 1</span><span class="pill">Write safe</span></div>
+      </header>
+      <main class="grid" id="grid"></main>
+      <footer class="strip">
+        <div class="favorites" id="favorites"></div>
+        <button class="command warm" id="audition">Audition</button>
+        <button class="command" id="next">Next</button>
+        <button class="command danger" id="panic">Panic</button>
+      </footer>
+    </div>
+    <script>
+      const pads = ["Lead TB 1","Dist TB 3","Moon Lead","Def Bass 2","OB Rezo Pad","White Noise","TR808 Kick","St.Ac.Piano"].map((name,i)=>({name,slot:["A11","A15","A53","B51","C54","E13","H52","I13"][i],cat:["Acid","Acid","Lead","Bass","Pad","FX","Rhythm","Keys"][i]}));
+      let active = 0;
+      function draw(){ grid.innerHTML=pads.map((p,i)=>`<button class="pad ${i===active?'active':''}" data-i="${i}"><span class="slot">${p.slot}</span><span class="name">${p.name}</span><span class="meta">${p.cat}</span></button>`).join(""); favorites.innerHTML=pads.slice(0,5).map((p,i)=>`<button data-i="${i}">${p.slot} ${p.name}</button>`).join(""); document.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{active=Number(b.dataset.i); status.textContent=`Selected ${pads[active].name}`; draw();}); }
+      audition.onclick=()=>status.textContent=`Audition phrase queued for ${pads[active].name}`;
+      next.onclick=()=>{active=(active+1)%pads.length; draw();};
+      panic.onclick=()=>status.textContent="All notes off requested";
+      draw();
+    </script>
+  </body>
+</html>
